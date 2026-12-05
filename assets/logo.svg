@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="20" y1="16" x2="106" y2="112" gradientUnits="userSpaceOnUse"><stop stop-color="#F1DDAF"/><stop offset="1" stop-color="#B9914C"/></linearGradient>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientTransform="matrix(75 88 -88 75 28 20)" gradientUnits="userSpaceOnUse"><stop stop-color="#292720"/><stop offset="1" stop-color="#101114"/></radialGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="34" fill="url(#bg)"/>
+  <rect x="3.5" y="3.5" width="121" height="121" rx="33.5" stroke="url(#gold)" stroke-opacity=".62"/>
+  <path d="M64 22.5 69.8 42l18.7-8.2-8.2 18.7 19.5 5.8-19.5 5.8 8.2 18.7-18.7-8.2L64 94.1l-5.8-19.5-18.7 8.2 8.2-18.7-19.5-5.8 19.5-5.8-8.2-18.7 18.7 8.2L64 22.5Z" fill="url(#gold)" fill-opacity=".17" stroke="url(#gold)" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M42 77.5 57.2 61l10.4 9.2L87 48" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M75.7 48H87v11.3" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42" cy="77.5" r="3" fill="#F1DDAF"/>
+</svg>
